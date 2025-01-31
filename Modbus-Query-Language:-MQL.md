@@ -15,6 +15,7 @@ For example:\
 &nbsp;&nbsp;&nbsp;&nbsp;`<YOUR QUERY HERE>`\
 `END`
 
+Only ONE query can be used per a block. 
 ## Using a Channel (Modbus Query Editor only)
 If you require to use a particular channel using the Modbus Query Editor, the `USING` keyword is required to select the channel. The `USING` keyword is followed by the name of the channel set. If no name is set for a Serial Monitor Channel, the selected COM port is then used. 
 For example:\
@@ -37,7 +38,6 @@ If you would like to set the channel as a master during a query (if not already 
 
 
 # Basic Operations
-Only ONE query can be used per a block. 
 ## Keywords
 
 `UNIT` - Sets the selected slave address, e.g.: `UNIT 2` equates to a Modbus device's address of 2. If not specified, an address of `1` is set.\
